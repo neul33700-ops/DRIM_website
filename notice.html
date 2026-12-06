@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   DR!M | 공지
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header>
+   <h1>DR!M</h1>
+   <p>찬양 동아리</p>
+
+   <nav>
+    <ul class="menu">
+     <li>
+      <a href="index.html">홈</a>
+     </li>
+
+     <li>
+      <a aria-current="page" href="notice.html">공지</a>
+     </li>
+
+     <li>
+      <a href="music.html"> 모음집</a>
+     </li>
+
+     <li>
+      <button id="darkBtn">🌙 다크모드</button>
+     </li>
+    </ul>
+   </nav>
+
+  </header>
+  <main class="wrap">
+   <h2>🚨동방 사용 규칙🚨</h2>
+   <div class="panel">
+    <p>
+     1. 사용한 악기와 물건은 제자리에 놓아 주세요.
+    </p>
+    <p>
+     2. 마지막으로 나갈 때 전원과 조명을 확인해 주세요.
+    </p>
+    <p>
+     3. 서로를 배려하며 깨끗하게 사용해 주세요.
+    </p>
+   </div>
+
+   <h2>동방 건의사항</h2>
+   <section class="panel entry">
+    <label for="suggestion">
+     건의
+    </label>
+    <input id="suggestion" placeholder="내용을 입력하세요" type="text"/>
+    <button id="suggestionBtn">
+     등록
+    </button>
+    <p aria-live="polite" class="hint" id="suggestionPreview">
+    </p>
+    <ul id="suggestionList">
+    </ul>
+   </section>
+   <p class="hint">
+    등록 내용은 이 브라우저에 저장됩니다.
+   </p>
+  </main>
+  <footer>
+   © 2026 DR!M | 찬양으로 함께하는 우리
+  </footer>
+  <script src="script.js">
+  </script>
+ </body>
+</html>
